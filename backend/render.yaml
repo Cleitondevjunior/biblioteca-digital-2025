@@ -1,0 +1,4 @@
+# Build configuration for Render.com
+
+# Backend será buildado com npm install automaticamente
+# Start command: npm start

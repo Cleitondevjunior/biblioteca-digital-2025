@@ -1,0 +1,20 @@
+# Render
+.env
+node_modules
+npm-debug.log
+.DS_Store
+
+# Logs
+logs
+*.log
+
+# Database
+*.sql
+!schema*.sql
+!init*.sql
+
+# IDEs
+.vscode
+.idea
+*.swp
+*.swo
